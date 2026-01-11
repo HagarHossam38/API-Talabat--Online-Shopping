@@ -1,0 +1,21 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Runtime.Serialization;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Talabat.Core.Entities.Order
+{
+    public enum OrderStatus
+    {
+        [EnumMember(Value = "Pending")] //to deal with it using keyword instead of int (ex:0)
+        Pending,
+        [EnumMember(Value = "Payment Received")]
+
+        PaymentReceived,
+        [EnumMember(Value = "Payment Failed")]
+
+        PaymentFailed
+    }
+}
